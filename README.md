@@ -1,193 +1,161 @@
-<!-- ## Hi there 👋 
-
-<!--
-**padql/padql** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=180&section=header&text=NAKATERRA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ARTISAN&descAlignY=58&descSize=15&descColor=FF5A1F&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=blur&color=0:000000,100:1a1a1a&height=180&section=header&text=LOGIKA%20YANG%20MENGEKANG&fontSize=38&fontColor=FFE135&fontAlignY=45&animation=fadeIn&desc=SOFTWARE%20ARTISAN%20%2F%20WEB%20DEVELOPER&descAlignY=65&descSize=15&descColor=3B82F6" width="100%"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/EST.-2026-000000?style=for-the-badge&labelColor=000000&color=FF5A1F"/>
-<img src="https://img.shields.io/badge/PROJECT-KATARSIS-000000?style=for-the-badge&labelColor=000000&color=FFDD00"/>
-<img src="https://img.shields.io/badge/JAKARTA-TIMUR-000000?style=for-the-badge&labelColor=000000&color=22C55E"/>
+![](https://img.shields.io/badge/SOFTWARE_ARTISAN-000000?style=for-the-badge&labelColor=FFE135&color=000000)
+![](https://img.shields.io/badge/PROJECT_KATARSIS-FF5733?style=for-the-badge&logoColor=white)
 
 </div>
 
 <br/>
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=700&color=FFDD00&background=000000&center=true&vCenter=true&repeat=true&width=560&height=45&lines=%3E+logika+yang+mengekang_;%3E+setiap+baris+kode+adalah+kendali.;%3E+status%3A+shipping.;%3E+index+logika%3A+95%25." />
-</div>
+## 002 / MANIFESTO
+
+> **"MEMBANGUN DUNIA SENDIRI DI ANTARA BARIS KODE ADALAH CARA TERBAIK UNTUK MENDAPATKAN KETENANGAN."**
+> — Manifesto Katarsis, 2026
+
+Project Katarsis bukan studio. Ini adalah **mekanisme koping**. Ketika emosi manusia terlalu membingungkan dan tidak bisa diprediksi, pikiran ini lari ke sistem biner yang jujur — di mana input yang benar akan selalu menghasilkan output yang benar.
+
+Mengubah baris kode pemrograman menjadi media katarsis emosional. Setiap deploy adalah momen pelepasan. Setiap bug yang diperbaiki adalah konflik internal yang diselesaikan.
 
 <br/>
 
-## LOGIKA YANG MENGEKANG_
-
-```
-Rekayasa perangkat lunak yang mengeksplorasi pembatasan emosi,
-konversi kecemasan, dan pencarian ketenangan absolut
-melalui penulisan kode fungsional.
-```
-
-<br/>
-
-<table width="100%"><tr><td>
-
-> **"MEMBANGUN DUNIA SENDIRI DI ANTARA BARIS KODE ADALAH CARA TERBAIK<br/>UNTUK MENDAPATKAN KETENANGAN."**
->
-> — MANIFESTO KATARSIS, 2026
-
-</td></tr></table>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/4-PROYEK%20AKTIF-000000?style=for-the-badge&labelColor=FF5A1F&color=000000"/>
-<img src="https://img.shields.io/badge/95%25-INDEX%20LOGIKA-000000?style=for-the-badge&labelColor=3D7FFF&color=000000"/>
-<img src="https://img.shields.io/badge/0-EMOSI%20LOG-000000?style=for-the-badge&labelColor=FF1B8D&color=000000"/>
-
-</div>
-
-<br/>
-
-## SIAPA SAYA?
-
-**PROJECT KATARSIS BUKAN STUDIO. INI ADALAH `MEKANISME KOPING.`**
-
-Satu orang gila. Satu mesin tangguh. Semua proyek dikerjakan — dari konsep sampai piksel terakhir di layar. Mengubah baris kode pemrograman menjadi media katarsis emosional: kontrol logika, dan peredam kecemasan melalui sistem biner yang jujur.
-
-```
-██████████████████████████████████████████████
-```
-
-## PRINSIP UTAMA
-
-<table width="100%"><tr><td bgcolor="#000000">
-
-**"SETIAP BARIS KODE ADALAH BENTUK KENDALI ATAS HIDUP YANG BERANTAKAN,<br/>MERETAS EMOSI DAN MERAKIT ULANG MENJADI BARIS KODE YANG DINGIN."**
-
-</td></tr></table>
-
-<br/>
-
-## STACK LOG
-
-| STATUS | STACK | PERAN | SEJAK |
-|:---:|:---|:---|:---:|
-| 🟢 | **JAVASCRIPT / TYPESCRIPT** | Bahasa Utama · Production | 2024 |
-| 🔵 | **TAILWIND CSS** | Styling System · Aktif | 2024 |
-| 🟡 | **REACT + VITE** | Frontend Utama · Aktif | 2024 |
-| 🟣 | **POSTGRESQL** | Relational Database · Production | 2024 |
-| 🟠 | **SUPABASE** | Backend & Database · Aktif | 2025 |
-| ⚫ | **VERCEL** | Deployment Platform · Deploy | 2025 |
-| 🔵 | **EXPO + REACT NATIVE** | Mobile Development · Aktif | 2026 |
-
-<br/>
-
-## PORTOFOLIO
-
-*Deretan proyek nyata. Mekanisme koping yang berfungsi di produksi.*
-
-<table width="100%">
-<tr><td bgcolor="#FFDD00"><b>01 · KEEPLY: STRUKTUR PENGHEMATAN</b></td></tr>
-<tr><td>
-
-Progressive Web App — anatomi pencatatan keuangan mahasiswa. Eksplorasi arsitektur digital untuk mendisiplinkan hasrat konsumtif, merakit ulang kecemasan menjadi angka yang bisa dikendalikan.
-
-`REACT` `VITE` `PWA`
-
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td bgcolor="#FF5A1F"><b>02 · TOKOQUDA: DISTRIBUSI INSTAN</b></td></tr>
-<tr><td>
-
-Digital E-Commerce — platform transaksi semi-otomatis untuk langganan premium. Integrasi formulir dinamis dan automasi database untuk memutus interaksi antar-manusia yang melelahkan.
-
-`SUPABASE` `DATABASE` `JSONB`
-
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td bgcolor="#8B5CF6"><b>03 · TOKOQUDA CONTROL PANEL</b></td></tr>
-<tr><td>
-
-Admin Dashboard — dibangun jauh dari kebisingan kota, di mana kesunyian memaksa fokus absolut. Visualisasi metrik realtime sebagai ruang kendali ketika semua variabel harus bisa diprediksi.
-
-`REACT` `DASHBOARD` `ANALYTICS`
-
-</td></tr>
-</table>
-
-<table width="100%">
-<tr><td bgcolor="#FF1B8D"><b>04 · CAUSEFAST: MANAGEMENT SYSTEM</b></td></tr>
-<tr><td>
-
-Mobile App (Expo) — sistem pencatatan data acara dan manajemen HTM/patungan berbasis mobile. Mengubah kekacauan koordinasi menjadi baris data yang patuh.
-
-`EXPO` `REACT NATIVE` `MOBILE`
-
-</td></tr>
+<table>
+<tr>
+<td align="center" width="33%"><b>4</b><br/><sub>PROYEK AKTIF</sub></td>
+<td align="center" width="33%"><b>95%</b><br/><sub>INDEX LOGIKA</sub></td>
+<td align="center" width="33%"><b>0</b><br/><sub>EMOSI LOG</sub></td>
+</tr>
 </table>
 
 <br/>
 
-## GITHUB STATS
+## DEVELOPER
+
+**Nakaterra** — *Satu orang gila. Satu mesin tangguh.* Semua proyek dikerjakan sendiri — dari konsep sampai piksel terakhir di layar.
+
+📍 Jakarta Timur · Remote-first
+⏱️ Waktu respons: 1–3 hari kerja (kecuali sedang dalam sesi debugging brutal)
+
+<br/>
+
+## 001 / STACK LOG
 
 <div align="center">
 
-<img src="https://github-readme-stats-blond-three-96.vercel.app/api?username=padql&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FF5A1F&icon_color=FFDD00&text_color=FFFFFF" width="48%"/>
-<img src="https://github-readme-stats-blond-three-96.vercel.app/api/top-langs/?username=padql&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FF5A1F&text_color=FFFFFF" width="40%"/>
+![](https://img.shields.io/badge/JavaScript-22C55E?style=for-the-badge&logo=javascript&logoColor=white)
+![](https://img.shields.io/badge/Tailwind_CSS-3B82F6?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![](https://img.shields.io/badge/React_+_Vite-FFE135?style=for-the-badge&logo=react&logoColor=black)
+![](https://img.shields.io/badge/PostgreSQL-FF2E9A?style=for-the-badge&logo=postgresql&logoColor=white)
+![](https://img.shields.io/badge/Supabase-FF5733?style=for-the-badge&logo=supabase&logoColor=white)
+![](https://img.shields.io/badge/Vercel-F97316?style=for-the-badge&logo=vercel&logoColor=white)
+![](https://img.shields.io/badge/Expo_+_React_Native-3B82F6?style=for-the-badge&logo=expo&logoColor=white)
 
 </div>
 
 <br/>
 
-## BUKA LOG
+## 003 / KOMPILASI (Proyek Terpilih)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**KEEPLY: STRUKTUR PENGHEMATAN**
+`PROGRESSIVE WEB APP · 2026`
+
+Anatomi pencatatan keuangan mahasiswa. Eksplorasi bagaimana arsitektur digital digunakan untuk mendisiplinkan hasrat konsumtif, sekaligus merakit ulang kecemasan menjadi angka-angka yang bisa dikendalikan.
+
+![](https://img.shields.io/badge/-REACT-FFE135?style=flat-square&labelColor=000) ![](https://img.shields.io/badge/-VITE-FFE135?style=flat-square&labelColor=000) ![](https://img.shields.io/badge/-PWA-FFE135?style=flat-square&labelColor=000)
+
+</td>
+<td width="50%" valign="top">
+
+**TOKOQUDA: DISTRIBUSI INSTAN**
+`DIGITAL E-COMMERCE · 2025/2026`
+
+Platform transaksi semi-otomatis untuk langganan premium. Integrasi formulir dinamis dan automasi database untuk memutus interaksi antar-manusia yang melelahkan — sistem pertukaran yang dingin dan presisi.
+
+![](https://img.shields.io/badge/-SUPABASE-FF5733?style=flat-square) ![](https://img.shields.io/badge/-DATABASE-FF5733?style=flat-square) ![](https://img.shields.io/badge/-JSONB-FF5733?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**TOKOQUDA: CONTROL PANEL**
+`ADMIN DASHBOARD · 2025`
+
+Antarmuka manajemen internal untuk memantau arus masuk data transaksi. Visualisasi metrik realtime sebagai ruang kendali ketika semua variabel harus bisa diprediksi.
+
+![](https://img.shields.io/badge/-REACT-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-DASHBOARD-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-ANALYTICS-3B82F6?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**CAUSEFAST: MANAGEMENT SYSTEM**
+`MOBILE APP (EXPO) · 2026`
+
+Sistem pencatatan data acara dan manajemen HTM berbasis mobile. Mengubah kekacauan koordinasi menjadi baris data yang patuh.
+
+![](https://img.shields.io/badge/-EXPO-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-REACT_NATIVE-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-MOBILE-3B82F6?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## PROSES: OVERHEATING → KATARSIS
+
+| # | Fase | Deskripsi |
+|---|------|-----------|
+| 01 | **OVERHEATING** | Akumulasi instruksi dan kecemasan masa depan yang menumpuk di memori. Sistem masuk fase redline. |
+| 02 | **SHUTDOWN** | Mati rasa emosional secara otomatis agar logika internal bisa bertahan tanpa interupsi. |
+| 03 | **PARSING** | Duduk berjam-jam di depan terminal, membedah emosi jadi variabel kode. |
+| 04 | **COMPILING** | Menulis baris skrip secara beralasan — membangun aplikasi web nyata yang berfungsi independen. |
+| 05 | **KATARSIS** | Momen pelepasan. Kode di-deploy ke produksi, rilis dari beban pikiran penciptanya. Log selesai. |
+
+<br/>
+
+## 📊 GITHUB STATS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=padql&show_icons=true&hide_border=true&bg_color=000000&title_color=FFE135&icon_color=FF5733&text_color=ffffff" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=padql&hide_border=true&background=000000&stroke=FFE135&ring=FF5733&fire=FF2E9A&currStreakLabel=FFE135" width="49%"/>
+
+</div>
+
+<br/>
+
+## 004 / LOG (Kontak)
 
 Terbuka untuk kolaborasi web, automasi sistem, atau sekadar bertukar logika.
 
-**Tidak menerima:**
-- Pengerjaan tanpa skema database yang jelas
-- Tenggat yang melanggar hukum ruang dan waktu
-- Anggaran sekadar "uang kopi" untuk ratusan baris logika
-
-<br/>
+**Tidak menerima:** pengerjaan tanpa skema database yang jelas · tenggat yang melanggar hukum ruang dan waktu · anggaran sekadar "uang kopi" untuk ratusan baris logika.
 
 <div align="center">
 
-<a href="https://github.com/padql"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FFFFFF"/></a>
-<img src="https://img.shields.io/badge/LINKEDIN-3D7FFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
-<a href="https://www.instagram.com/qudalautt"><img src="https://img.shields.io/badge/INSTAGRAM-FF1B8D?style=for-the-badge&logo=instagram&logoColor=FFFFFF"/></a>
-<a href="https://projectkatarsis.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FF5A1F?style=for-the-badge&logo=vercel&logoColor=000000"/></a>
+[![GITHUB](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/padql)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihfadzh-diinaka-61634b337/)
+[![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-FF2E9A?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/qudalautt)
+[![EMAIL](https://img.shields.io/badge/EMAIL-FFE135?style=for-the-badge&logo=gmail&logoColor=black)](mailto:projectkatarsisweb@gmail.com)
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/WAKTU%20RESPONS-1--3%20HARI%20KERJA-FFDD00?style=for-the-badge&labelColor=000000"/>
-
-<sub>kecuali sedang dalam sesi debugging brutal</sub>
+**[projectkatarsisweb.my.id →](https://www.projectkatarsis.my.id/)**
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=110&section=footer&text=%C2%A9%202026%20PROJECT%20KATARSIS&fontSize=16&fontColor=FF5A1F&fontAlignY=75&animation=fadeIn" width="100%"/>
+<div align="center">
 
-<div align="center"><sub>DIBANGUN DENGAN LOGIKA, KECEMASAN, DAN DEGRADASI RASA</sub></div>
+<img src="https://capsule-render.vercel.app/api?type=blur&color=0:1a1a1a,100:000000&height=100&section=footer" width="100%"/>
+
+© 2026 <b style="color:#FFE135">PROJECT KATARSIS</b>
+<br/>
+<sub>DIBANGUN DENGAN LOGIKA, KECEMASAN, DAN DEGRADASI RASA</sub>
+
+</div>
