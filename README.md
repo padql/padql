@@ -1,161 +1,140 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:000000,100:1a1a1a&height=180&section=header&text=LOGIKA%20YANG%20MENGEKANG&fontSize=38&fontColor=FFE135&fontAlignY=45&animation=fadeIn&desc=SOFTWARE%20ARTISAN%20%2F%20WEB%20DEVELOPER&descAlignY=65&descSize=15&descColor=3B82F6" width="100%"/>
+<code>padql@github ~ $ ./maintainer.sh --init</code>
 
-<br/>
+<br/><br/>
 
-![](https://img.shields.io/badge/SOFTWARE_ARTISAN-000000?style=for-the-badge&labelColor=FFE135&color=000000)
-![](https://img.shields.io/badge/PROJECT_KATARSIS-FF5733?style=for-the-badge&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-system-scan-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/system-scan?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-system-scan-1&mode=dark" width="860" alt="Nakaterra — animated maintainer system scan" />
+</picture>
 
 </div>
 
 <br/>
 
-## 002 / MANIFESTO
+## ⪧ whoami
 
-> **"MEMBANGUN DUNIA SENDIRI DI ANTARA BARIS KODE ADALAH CARA TERBAIK UNTUK MENDAPATKAN KETENANGAN."**
-> — Manifesto Katarsis, 2026
+```txt
+Nakaterra — Software Artisan / Web Developer
+Satu orang gila. Satu mesin tangguh.
+Mengubah baris kode jadi media katarsis emosional —
+setiap deploy adalah momen pelepasan.
+```
 
-Project Katarsis bukan studio. Ini adalah **mekanisme koping**. Ketika emosi manusia terlalu membingungkan dan tidak bisa diprediksi, pikiran ini lari ke sistem biner yang jujur — di mana input yang benar akan selalu menghasilkan output yang benar.
-
-Mengubah baris kode pemrograman menjadi media katarsis emosional. Setiap deploy adalah momen pelepasan. Setiap bug yang diperbaiki adalah konflik internal yang diselesaikan.
-
-<br/>
-
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="33%"><b>4</b><br/><sub>PROYEK AKTIF</sub></td>
-<td align="center" width="33%"><b>95%</b><br/><sub>INDEX LOGIKA</sub></td>
-<td align="center" width="33%"><b>0</b><br/><sub>EMOSI LOG</sub></td>
+<td width="33%" valign="top" align="center"><h3>Fokus</h3><code>JavaScript</code> · <code>PHP</code> · <code>CSS</code></td>
+<td width="33%" valign="top" align="center"><h3>Bukti</h3>4 repositori publik · 2 stars</td>
+<td width="33%" valign="top" align="center"><h3>Kontribusi</h3>153 kontribusi · 54 hari aktif</td>
 </tr>
 </table>
 
 <br/>
 
-## DEVELOPER
-
-**Nakaterra** — *Satu orang gila. Satu mesin tangguh.* Semua proyek dikerjakan sendiri — dari konsep sampai piksel terakhir di layar.
-
-📍 Jakarta Timur · Remote-first
-⏱️ Waktu respons: 1–3 hari kerja (kecuali sedang dalam sesi debugging brutal)
-
-<br/>
-
-## 001 / STACK LOG
+## ⪧ toolbox --list
 
 <div align="center">
 
-![](https://img.shields.io/badge/JavaScript-22C55E?style=for-the-badge&logo=javascript&logoColor=white)
-![](https://img.shields.io/badge/Tailwind_CSS-3B82F6?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![](https://img.shields.io/badge/React_+_Vite-FFE135?style=for-the-badge&logo=react&logoColor=black)
-![](https://img.shields.io/badge/PostgreSQL-FF2E9A?style=for-the-badge&logo=postgresql&logoColor=white)
-![](https://img.shields.io/badge/Supabase-FF5733?style=for-the-badge&logo=supabase&logoColor=white)
-![](https://img.shields.io/badge/Vercel-F97316?style=for-the-badge&logo=vercel&logoColor=white)
-![](https://img.shields.io/badge/Expo_+_React_Native-3B82F6?style=for-the-badge&logo=expo&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stack-1&mode=dark" width="100%" alt="Nakaterra open-source technology toolbox" />
+</picture>
 
 </div>
 
+<table width="100%">
+<tr>
+<td width="17%" align="center"><strong>JavaScript</strong><br/><sub>73%</sub></td>
+<td width="17%" align="center"><strong>PHP</strong><br/><sub>17%</sub></td>
+<td width="17%" align="center"><strong>CSS</strong><br/><sub>6%</sub></td>
+<td width="17%" align="center"><strong>SCSS</strong><br/><sub>3%</sub></td>
+<td width="17%" align="center"><strong>HTML</strong><br/><sub>1%</sub></td>
+<td width="17%" align="center"><strong>Hack</strong><br/><sub>0%</sub></td>
+</tr>
+</table>
+
+<sub>Stack produksi yang lebih luas — React, Vite, Tailwind CSS, PostgreSQL, Supabase, Vercel, Expo + React Native — dipakai di proyek-proyek di bawah.</sub>
+
 <br/>
 
-## 003 / KOMPILASI (Proyek Terpilih)
+## ⪧ repositories --highlight
 
-<table>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&repos=padql%2FCauseFast%2Cpadql%2FUKMVERSE&v=oss-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&repos=padql%2FCauseFast%2Cpadql%2FUKMVERSE&v=oss-projects-1&mode=dark" width="860" alt="Nakaterra maintainer repositories" />
+</picture>
+
+</div>
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-**KEEPLY: STRUKTUR PENGHEMATAN**
-`PROGRESSIVE WEB APP · 2026`
-
-Anatomi pencatatan keuangan mahasiswa. Eksplorasi bagaimana arsitektur digital digunakan untuk mendisiplinkan hasrat konsumtif, sekaligus merakit ulang kecemasan menjadi angka-angka yang bisa dikendalikan.
-
-![](https://img.shields.io/badge/-REACT-FFE135?style=flat-square&labelColor=000) ![](https://img.shields.io/badge/-VITE-FFE135?style=flat-square&labelColor=000) ![](https://img.shields.io/badge/-PWA-FFE135?style=flat-square&labelColor=000)
-
+<h3><a href="https://github.com/padql/CauseFast">CauseFast</a></h3>
+<p>Sistem manajemen acara berbasis mobile (Expo) — pencatatan HTM dan koordinasi jadwal, mengubah kekacauan lapangan jadi baris data yang patuh.</p>
+<p><sub>Expo · React Native · Mobile</sub></p>
 </td>
 <td width="50%" valign="top">
-
-**TOKOQUDA: DISTRIBUSI INSTAN**
-`DIGITAL E-COMMERCE · 2025/2026`
-
-Platform transaksi semi-otomatis untuk langganan premium. Integrasi formulir dinamis dan automasi database untuk memutus interaksi antar-manusia yang melelahkan — sistem pertukaran yang dingin dan presisi.
-
-![](https://img.shields.io/badge/-SUPABASE-FF5733?style=flat-square) ![](https://img.shields.io/badge/-DATABASE-FF5733?style=flat-square) ![](https://img.shields.io/badge/-JSONB-FF5733?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**TOKOQUDA: CONTROL PANEL**
-`ADMIN DASHBOARD · 2025`
-
-Antarmuka manajemen internal untuk memantau arus masuk data transaksi. Visualisasi metrik realtime sebagai ruang kendali ketika semua variabel harus bisa diprediksi.
-
-![](https://img.shields.io/badge/-REACT-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-DASHBOARD-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-ANALYTICS-3B82F6?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-**CAUSEFAST: MANAGEMENT SYSTEM**
-`MOBILE APP (EXPO) · 2026`
-
-Sistem pencatatan data acara dan manajemen HTM berbasis mobile. Mengubah kekacauan koordinasi menjadi baris data yang patuh.
-
-![](https://img.shields.io/badge/-EXPO-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-REACT_NATIVE-3B82F6?style=flat-square) ![](https://img.shields.io/badge/-MOBILE-3B82F6?style=flat-square)
-
+<h3><a href="https://github.com/ARFAMFADHILLAH/UKMVERSE">UKMVERSE</a></h3>
+<p>Website direktori UMKM Indonesia. Monorepo berisi backend API dan frontend web — kontribusi kolaboratif.</p>
+<p><sub>JavaScript · ⭐ 1</sub></p>
 </td>
 </tr>
 </table>
 
 <br/>
 
-## PROSES: OVERHEATING → KATARSIS
-
-| # | Fase | Deskripsi |
-|---|------|-----------|
-| 01 | **OVERHEATING** | Akumulasi instruksi dan kecemasan masa depan yang menumpuk di memori. Sistem masuk fase redline. |
-| 02 | **SHUTDOWN** | Mati rasa emosional secara otomatis agar logika internal bisa bertahan tanpa interupsi. |
-| 03 | **PARSING** | Duduk berjam-jam di depan terminal, membedah emosi jadi variabel kode. |
-| 04 | **COMPILING** | Menulis baris skrip secara beralasan — membangun aplikasi web nyata yang berfungsi independen. |
-| 05 | **KATARSIS** | Momen pelepasan. Kode di-deploy ke produksi, rilis dari beban pikiran penciptanya. Log selesai. |
-
-<br/>
-
-## 📊 GITHUB STATS
+## ⪧ stats --signal
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=padql&show_icons=true&hide_border=true&bg_color=000000&title_color=FFE135&icon_color=FF5733&text_color=ffffff" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=padql&hide_border=true&background=000000&stroke=FFE135&ring=FF5733&fire=FF2E9A&currStreakLabel=FFE135" width="49%"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stats-1&mode=dark" width="100%" alt="Nakaterra open-source signal" />
+</picture>
 
 </div>
 
 <br/>
 
-## 004 / LOG (Kontak)
-
-Terbuka untuk kolaborasi web, automasi sistem, atau sekadar bertukar logika.
-
-**Tidak menerima:** pengerjaan tanpa skema database yang jelas · tenggat yang melanggar hukum ruang dan waktu · anggaran sekadar "uang kopi" untuk ratusan baris logika.
+## ⪧ heatmap --trail
 
 <div align="center">
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/padql)
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihfadzh-diinaka-61634b337/)
-[![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-FF2E9A?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/qudalautt)
-[![EMAIL](https://img.shields.io/badge/EMAIL-FFE135?style=for-the-badge&logo=gmail&logoColor=black)](mailto:projectkatarsisweb@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-heatmap-1&mode=dark" width="100%" alt="Nakaterra contribution trail" />
+</picture>
 
-**[projectkatarsisweb.my.id →](https://www.projectkatarsis.my.id/)**
+</div>
+
+<hr/>
+
+## ⪧ contact --open
+
+Terbuka untuk kolaborasi web, automasi sistem, atau sekadar bertukar logika. Buka issue, kirim PR, atau langsung sapa lewat kanal di bawah.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-social-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/social?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-social-1&mode=dark" width="100%" alt="Nakaterra community links" />
+</picture>
+
+<br/>
+
+<a href="https://github.com/padql">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ihfadzh-diinaka-61634b337/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://instagram.com/qudalautt">Instagram</a> &nbsp;·&nbsp;
+<a href="mailto:projectkatarsisweb@gmail.com">Email</a> &nbsp;·&nbsp;
+<a href="https://www.projectkatarsis.my.id/">Website</a>
 
 </div>
 
 <br/>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:1a1a1a,100:000000&height=100&section=footer" width="100%"/>
-
-© 2026 <b style="color:#FFE135">PROJECT KATARSIS</b>
-<br/>
-<sub>DIBANGUN DENGAN LOGIKA, KECEMASAN, DAN DEGRADASI RASA</sub>
-
+<sub>Nakaterra · Jakarta Timur, remote-first · profil dibangun dengan <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
 </div>
