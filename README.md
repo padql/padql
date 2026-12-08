@@ -1,140 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nakaterra</h1>
 
-<code>padql@github ~ $ ./maintainer.sh --init</code>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<br/><br/>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-system-scan-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/system-scan?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-system-scan-1&mode=dark" width="860" alt="Nakaterra — animated maintainer system scan" />
-</picture>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=padql"><img src="https://www.gitskins.com/api/section/stats?username=padql&theme=github-dark&mode=dark" alt="padql's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=padql&theme=nightowl&hide_border=true&cache_seconds=86400" alt="padql's GitHub Streak" width="49%" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=padql&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=padql&theme=github-dark&mode=dark" alt="Nakaterra's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=padql&theme=github-dark&mode=dark" alt="padql's Activity Graph" />
+</p>
 
-<br/>
+## 🛠️ Languages & Tools
 
-## ⪧ whoami
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-```txt
-Nakaterra — Software Artisan / Web Developer
-Satu orang gila. Satu mesin tangguh.
-Mengubah baris kode jadi media katarsis emosional —
-setiap deploy adalah momen pelepasan.
-```
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top" align="center"><h3>Fokus</h3><code>JavaScript</code> · <code>PHP</code> · <code>CSS</code></td>
-<td width="33%" valign="top" align="center"><h3>Bukti</h3>4 repositori publik · 2 stars</td>
-<td width="33%" valign="top" align="center"><h3>Kontribusi</h3>153 kontribusi · 54 hari aktif</td>
-</tr>
-</table>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<br/>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## ⪧ toolbox --list
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stack-1&mode=dark" width="100%" alt="Nakaterra open-source technology toolbox" />
-</picture>
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="17%" align="center"><strong>JavaScript</strong><br/><sub>73%</sub></td>
-<td width="17%" align="center"><strong>PHP</strong><br/><sub>17%</sub></td>
-<td width="17%" align="center"><strong>CSS</strong><br/><sub>6%</sub></td>
-<td width="17%" align="center"><strong>SCSS</strong><br/><sub>3%</sub></td>
-<td width="17%" align="center"><strong>HTML</strong><br/><sub>1%</sub></td>
-<td width="17%" align="center"><strong>Hack</strong><br/><sub>0%</sub></td>
-</tr>
-</table>
-
-<sub>Stack produksi yang lebih luas — React, Vite, Tailwind CSS, PostgreSQL, Supabase, Vercel, Expo + React Native — dipakai di proyek-proyek di bawah.</sub>
-
-<br/>
-
-## ⪧ repositories --highlight
-
-<div align="center">
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&repos=padql%2FCauseFast%2Cpadql%2FUKMVERSE&v=oss-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&repos=padql%2FCauseFast%2Cpadql%2FUKMVERSE&v=oss-projects-1&mode=dark" width="860" alt="Nakaterra maintainer repositories" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=padql&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=padql&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=padql&theme=github-dark&mode=dark" />
 </picture>
 
-</div>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/padql/CauseFast">CauseFast</a></h3>
-<p>Sistem manajemen acara berbasis mobile (Expo) — pencatatan HTM dan koordinasi jadwal, mengubah kekacauan lapangan jadi baris data yang patuh.</p>
-<p><sub>Expo · React Native · Mobile</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/ARFAMFADHILLAH/UKMVERSE">UKMVERSE</a></h3>
-<p>Website direktori UMKM Indonesia. Monorepo berisi backend API dan frontend web — kontribusi kolaboratif.</p>
-<p><sub>JavaScript · ⭐ 1</sub></p>
-</td>
-</tr>
-</table>
-
-<br/>
-
-## ⪧ stats --signal
-
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&style=terminal&v=oss-stats-1&mode=dark" width="100%" alt="Nakaterra open-source signal" />
-</picture>
-
+  <!---->
 </div>
 
-<br/>
-
-## ⪧ heatmap --trail
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-heatmap-1&mode=dark" width="100%" alt="Nakaterra contribution trail" />
-</picture>
-
-</div>
-
-<hr/>
-
-## ⪧ contact --open
-
-Terbuka untuk kolaborasi web, automasi sistem, atau sekadar bertukar logika. Buka issue, kirim PR, atau langsung sapa lewat kanal di bawah.
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-social-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=padql&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F174314925%3Fu%3D87b3cb557032320393657098f8950a5cdfc12915%26v%3D4&v=oss-social-1&mode=dark" width="100%" alt="Nakaterra community links" />
-</picture>
-
-<br/>
-
-<a href="https://github.com/padql">GitHub</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/ihfadzh-diinaka-61634b337/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://instagram.com/qudalautt">Instagram</a> &nbsp;·&nbsp;
-<a href="mailto:projectkatarsisweb@gmail.com">Email</a> &nbsp;·&nbsp;
-<a href="https://www.projectkatarsis.my.id/">Website</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-<sub>Nakaterra · Jakarta Timur, remote-first · profil dibangun dengan <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-</div>
+<p align="center"><sub>Nakaterra · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=padql">GitSkins</a></sub></p>
